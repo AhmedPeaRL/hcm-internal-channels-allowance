@@ -1,0 +1,18 @@
+{
+  "internal_channels": {
+    "allowed": [
+      "description",
+      "witness",
+      "registration",
+      "archival"
+    ],
+    "forbidden": [
+      "decision",
+      "evaluation",
+      "prioritization",
+      "optimization"
+    ]
+  },
+
+  "core_rule": "channels_carry_information_not_intent"
+}
