@@ -1,0 +1,1 @@
+# hcm-internal-channels-allowance
